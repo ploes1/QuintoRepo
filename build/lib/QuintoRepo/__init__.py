@@ -1,2 +1,2 @@
-def saludar(nombre):
-    return "Hola " + nombre + ", este es mi primer paquete pip!"
+def saludo(nombre):
+    return "Hola " + nombre + ", desde el repo de Platzi"
